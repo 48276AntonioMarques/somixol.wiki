@@ -31,17 +31,17 @@ The UX is expected to be like the following lines:
 In order to aid the understading some points must be made, like, for instance:
 * **Stage** - previously meantioned as "network" is a concept to describe the communication on the actual lan network, which means to create the ideia that devices can on send commands to other devices that are on the same "virtual (exclusive) space".
 
-* **Key** - "mnemonic" is used here to describe the sequence of characters that will be used to identify the stage and to make a request from any device on the network to connect to it.
+* **Invite** - "mnemonic" is used here to describe the sequence of characters that will be used to identify the stage and to make a request from any device on the network to connect to it.
 
 * **Stranger** - Any device that tries to join a stage.
 
 * **Door** - Protocol that defines the way devices can join a stage.
 
-* **Guest** - Any device that provides a valid key at the door.
+* **Guest** - Any device that provides a valid invite at the door.
 
-* **Doorman** - The device that is already on the stage from wich the user is fetching a key.
+* **Doorman** - The device that is already on the stage from wich the user is fetching a invite.
 
-* **Credential** - Key used to encrypt all the coomunication between guests.
+* **Credential** - Invite used to encrypt all the coomunication between guests.
 
 ### The door protocol
 For network communication, since the system is decentralized, there's a need to have peer-to-peer connections.
