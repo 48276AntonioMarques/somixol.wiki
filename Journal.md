@@ -47,5 +47,7 @@ In order to aid the understading some points must be made, like, for instance:
 For network communication, since the system is decentralized, there's a need to have peer-to-peer connections.
 Which is tangible since all devices must be in the same network.
 With this in mind the network protocol must follow this steps:
-![somixol-1](https://github.com/48276AntonioMarques/somixol/assets/80787328/9845d009-e1be-430f-9c2f-a8e77d16863f)
+<div style="text-align:center">
+    <img src="https://github.com/48276AntonioMarques/somixol/assets/80787328/9845d009-e1be-430f-9c2f-a8e77d16863f" alt="Image explaining protocol"/>
+</div>
 
