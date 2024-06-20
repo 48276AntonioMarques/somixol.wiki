@@ -48,6 +48,6 @@ For network communication, since the system is decentralized, there's a need to 
 Which is tangible since all devices must be in the same network.
 With this in mind the network protocol must follow this steps:
 <div align="center">
-    <img src="https://github.com/48276AntonioMarques/somixol/assets/80787328/9845d009-e1be-430f-9c2f-a8e77d16863f" alt="Image explaining protocol"/>
+    <img src="https://github.com/48276AntonioMarques/somixol/assets/80787328/1340bf08-6dba-4452-a012-32ea635bb82a" alt="Image explaining protocol"/>
 </div>
 
