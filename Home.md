@@ -2,4 +2,4 @@ Welcome to the somixol wiki!
 
 Index:
 
-* (Diary)[]
+* (Journal)[https://github.com/48276AntonioMarques/somixol/wiki/Journal]
