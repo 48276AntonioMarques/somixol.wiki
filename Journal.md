@@ -51,3 +51,6 @@ With this in mind the network protocol must follow this steps:
     <img src="https://github.com/48276AntonioMarques/somixol/assets/80787328/1340bf08-6dba-4452-a012-32ea635bb82a" alt="Image explaining protocol"/>
 </div>
 
+### Broadcasting
+For the doorman's broadcasting this article looks like the starting point: [Java broadcast/multicast](https://www.baeldung.com/java-broadcast-multicast).
+The invite will have the port used on the broadcasting embebed.
