@@ -9,10 +9,17 @@ In here there will be all the decisions taken during the development of the proj
 For a while I've been thinking about how anoying it is when I what to leave my computer without stoping what I'm doing (e.g. watching a video/stream, talking on call...).
 
 ### Goal
-Therefore as a proof of concept and for my personal use I thought of creating this application along with an android app (TO BE MADE) on where I could quickly control my audio settings (sound inputs/outputs, microphone gain, microphone enable/disable)
+Proof of concept and for my personal use.
+I thought of creating this application along with an android app.
+Where I could quickly control my audio settings:
+* audio inputs devices
+* audio outputs devices
+* microphone gain
+* microphone toogle
 
 ### Plan
-The plan, for now, is to develop this application to be decentralized (meaning it doesn't require a main device, nor a server nor an account), in contrast with spotify for instance.
+The plan, for now, is to develop this application to be decentralized.
+Meaning it doesn't require a main device, nor a server or an account, in contrast with spotify for instance.
 
 ### User Experience
 The UX is expected to be like the following lines:
