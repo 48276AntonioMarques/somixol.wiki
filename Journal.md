@@ -29,7 +29,23 @@ The UX is expected to be like the following lines:
 
 ### Concepts
 In order to aid the understading some points must be made, like, for instance:
-* "Network" is the concept to describe the communication on the actual lan network, which means to create the ideia that devices can on send commands to other devices that are on the same "virtual space", and from this point forward will always be mentioned as **room**.
+* **Stage** - previously meantioned as "network" is a concept to describe the communication on the actual lan network, which means to create the ideia that devices can on send commands to other devices that are on the same "virtual (exclusive) space".
 
-* "mnemonic" is used here to describe the sequence of characters that will be used to identify the network and to make a request from any device on the network to connect to a **room**. This concept from now on is going to be named **door knock**
+* **Key** - "mnemonic" is used here to describe the sequence of characters that will be used to identify the stage and to make a request from any device on the network to connect to it.
+
+* **Stranger** - Any device that tries to join a stage.
+
+* **Door** - Protocol that defines the way devices can join a stage.
+
+* **Guest** - Any device that provides a valid key at the door.
+
+* **Doorman** - The device that is already on the stage from wich the user is fetching a key.
+
+* **Credential** - Key used to encrypt all the coomunication between guests.
+
+### The door protocol
+For network communication, since the system is decentralized, there's a need to have peer-to-peer connections.
+Which is tangible since all devices must be in the same network.
+With this in mind the network protocol must follow this steps:
+![somixol-1](https://github.com/48276AntonioMarques/somixol/assets/80787328/9845d009-e1be-430f-9c2f-a8e77d16863f)
 
